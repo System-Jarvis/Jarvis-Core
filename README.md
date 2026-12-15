@@ -5,39 +5,37 @@
 
 ## About This Repository
 
-This repository contains the core development work and technical documentation for the J.A.R.V.I.S. project.
+This repository holds the developmental workflow and technical documentation for the J.A.R.V.I.S. Project. This project was created and is being developed by Maya Jurczak and Jeffrey McNaughton.
 
-J.A.R.V.I.S. is being developed to incorporate specialized AI agents capable of assisting users, coordinating tasks, and interacting with computing systems.
-
-The repository will document project development, research, hardware, infrastructure, and planned capabilities as the platform evolves.
+This repository contains documentation on the project's development, research, hardware, infrastructure, and potential future capabilities as it continues to evolve.
 
 ## Project Status
 
 **Current Stage:** Early Development
 
-The project is currently focused on establishing its foundation, self-hosted infrastructure, and documenting its possible capabilities.
+This project is currently building its foundation, improving its infrastructure, and documenting potential future capabilities.
+
+## Documentation
 
 ## Documentation
 
 | Category | Description |
 |---|---|
-| Project | Goals, Roadmap, and Progress |
-| Agents | J.A.R.V.I.S. Agent Network and Profiles |
-| Features | Conversations and Voice Capabilities |
-| Hardware | Equipment Inventory, Rack Installation, and Potential Upgrades |
-| Infrastructure | Server Deployment, Configuration, and Remote Access |
+| Project | Project overview, objectives, roadmap, development phases, and progress. |
+| Agents | J.A.N. architecture, individual agent profiles, responsibilities, and capabilities. |
+| Architecture | System design, core components, agent communication, and integrations. |
+| Features | Current and proposed capabilities, functionality, and system interactions. |
+| Hardware | Equipment inventory, hardware specifications, rack installation, and upgrades. |
+| Infrastructure | Server deployment, networking, operating systems, configuration, and remote access. |
+| Security | Access control, credential management, system monitoring, and security policies. |
+| Development | Development standards, programming languages, testing, and contribution guidelines. |
+| Research | Experimental technologies, proof-of-concept projects, and feasibility studies. |
 
 ## Development Philosophy
 
-J.A.R.V.I.S. is being developed with:
+J.A.R.V.I.S. is being built with:
 
 - Self-hosted infrastructure
-- Modular and extensible capabilities
-- Secure and authorized system interactions
-- Research-driven technical decisions
-- Thorough documentation and testing
-- Incremental development and continuous improvement
-
-## Project Organization
-
-J.A.R.V.I.S. is developed under the [System-Jarvis](https://github.com/System-Jarvis) GitHub organization.
+- Modular capabilities
+- Incremental development
+- Continuous improvement
