@@ -20,9 +20,7 @@ Due to him being the central AI, J.A.R.V.I.S. will help users interact with the 
 
 ### Agent Orchestration
 
-J.A.R.V.I.S. is planned to serve as the primary point of
-coordination between the agents that make up the Agent
-Network.
+J.A.R.V.I.S. is planned to serve as the primary point of coordination between the agents that make up the Agent Network.
 
 His responsibilities will include:
 
@@ -38,13 +36,9 @@ His responsibilities will include:
 - Coordinating multi-agent conversations and conferences
 - Managing failed or incomplete delegated tasks
 
-Although J.A.R.V.I.S. serves as Central Intelligence,
-users will retain the ability to communicate directly
-with individual agents without requiring his involvement.
+Although J.A.R.V.I.S. serves as Central Intelligence, users will retain the ability to communicate directly with individual agents without requiring his involvement.
 
 ### General Assistance
-
-J.A.R.V.I.S. is intended to act as a general-purpose assistant within the platform.
 
 Capabilities include:
 
@@ -55,8 +49,6 @@ Capabilities include:
 
 ### Decision Support
 
-J.A.R.V.I.S. is intended to assist users in evaluating information and making informed decisions.
-
 Capabilities include:
 
 - Comparing available options
@@ -65,25 +57,11 @@ Capabilities include:
 - Presenting recommendations with supporting reasoning
 - Requesting clarification or authorization when necessary
 
-J.A.R.V.I.S. will support user decision-making rather than assuming authority over consequential decisions.
-
-## Agent Network Interaction
-
-### Coordination
-
-J.A.R.V.I.S. will serve as a coordination point for activities involving multiple agents.
-
-### Direct Agent Access
-
-Users are intended to communicate directly with individual agents without requiring every interaction to pass through J.A.R.V.I.S.
-
-### Multi-Agent Conferences
-
-J.A.R.V.I.S. is planned to participate in and help coordinate shared conversations involving multiple agents and users.
+Disclaimer: J.A.R.V.I.S. won't assume authority over decision making; instead, he will support user decision-making by answering questions for the user and comparing the pros and cons of decisions.
 
 ## Security and Authorization
 
-J.A.R.V.I.S. must operate within authorized boundaries.
+Disclaimer: J.A.R.V.I.S. must operate within pre-authorized boundaries.
 
 Development will prioritize:
 
@@ -93,14 +71,3 @@ Development will prioritize:
 - Human oversight of consequential actions
 - Logging and accountability for significant operations
 - Clear separation between recommendations and executed actions
-
-## Future Documentation
-
-Additional documentation may cover:
-
-- Core intelligence prototype
-- Agent coordination experiments
-- User interaction design
-- Decision-support behavior
-- Authorized tool and system integrations
-- Testing and evaluation results
