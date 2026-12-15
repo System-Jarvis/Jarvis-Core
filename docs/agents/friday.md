@@ -3,13 +3,9 @@
 
 ## Overview
 
-F.R.I.D.A.Y. serves as the Operations agent of the J.A.R.V.I.S. Agent Network (J.A.N.).
-
-F.R.I.D.A.Y. is intended to assist users with automation, communication, and productivity by supporting operational tasks and workflows.
+F.R.I.D.A.Y. serves as a specialized AI in Operations agent for the J.A.R.V.I.S. Agent Network (J.A.N.). The purpose of F.R.I.D.A.Y. is to assist users with automation, communication, and productivity by supporting operational tasks and workflows.
 
 Users will be able to interact directly with F.R.I.D.A.Y. or involve the agent in coordinated activities with other members of J.A.N.
-
-## Role and Responsibilities
 
 **Role:** Operations
 
